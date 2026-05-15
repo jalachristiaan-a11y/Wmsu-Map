@@ -1,0 +1,284 @@
+:root {
+    --crimson: #9d0610;
+    --dark-crimson: #7a040b;
+    --white: #ffffff;
+    --gray: #f4f4f4;
+    --text-dark: #1a1a1a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+html, body { 
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    width: 100%;
+}
+
+/* Navbar - High Contrast */
+.navbar {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 20px 0;
+    background: rgba(0,0,0,0.2);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo { color: var(--white); font-weight: 800; text-transform: uppercase; letter-spacing: 1px; }
+
+nav ul { display: flex; list-style: none; gap: 30px; }
+
+nav ul li a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+.active {
+    color: crimson;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background: url('../images/CTE.png') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+    position: relative;
+    color: var(--white);
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(to right, rgba(0,0,0,0.8), transparent);
+}
+
+.hero-content { position: relative; max-width: 700px; }
+
+.hero-content h1 { font-size: 4rem; font-weight: 800; line-height: 1.1; margin-bottom: 20px; }
+
+.hero-content span { color: var(--crimson); }
+
+.hero-content p { font-size: 1.1rem; margin-bottom: 30px; opacity: 0.9; }
+
+/* Buttons */
+.btn {
+    padding: 15px 35px;
+    text-decoration: none;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 4px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-red { background: var(--crimson); color: var(--white); margin-right: 15px; }
+
+.btn-outline { border: 2px solid var(--white); color: var(--white); }
+
+.btn-white { background: var(--white); color: var(--crimson); }
+
+.btn:hover { transform: translateY(-3px); opacity: 0.9; }
+
+/* Red Banner Bar (From Screenshot) */
+.red-bar {
+    background: var(--crimson);
+    padding: 60px 20px;
+    color: var(--white);
+}
+
+.bar-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Features Grid */
+.features { padding: 100px 20px; background: var(--white); text-align: center; }
+
+.section-header h2 { font-size: 2.5rem; margin-bottom: 50px; position: relative; }
+
+.section-header h2::after {
+    content: ''; display: block; width: 60px; height: 4px; background: var(--crimson);
+    margin: 10px auto;
+}
+
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    padding: 40px;
+    background: var(--gray);
+    border-radius: 8px;
+    transition: 0.3s;
+    border-bottom: 4px solid transparent;
+}
+
+.card:hover { border-bottom: 4px solid var(--crimson); transform: translateY(-10px); }
+
+.card .icon { font-size: 3rem; margin-bottom: 20px; }
+
+/* About Section Split */
+.about-split { padding: 100px 10%; background: var(--gray); }
+
+.sub-label { color: var(--crimson); font-weight: 700; text-transform: uppercase; display: block; margin-bottom: 10px; }
+
+.about-text h2 { font-size: 3rem; margin-bottom: 20px; }
+
+.about-text span { color: var(--crimson); }
+
+footer { background: #111; color: #777; padding: 40px; text-align: center; }
+
+/* How-to-Use Section */
+.how-to-use {
+    background: var(--white);
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.how-to-use .section-header h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: var(--text-dark);
+}
+
+.steps-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+
+.step {
+    background: var(--gray);
+    padding: 40px 25px;
+    border-radius: 8px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    transition: all 0.3s ease;
+    border-bottom: 4px solid transparent;
+}
+
+.step:hover {
+    transform: translateY(-10px);
+    border-bottom: 4px solid var(--crimson);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.step-number {
+    background: var(--crimson);
+    color: var(--white);
+    font-weight: 700;
+    font-size: 1.2rem;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* Responsive Navigation Implementation */
+#nav-check {
+    display: none;
+}
+
+.nav-toggler {
+    display: none;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2.5rem; /* Reduced from 4rem for small screens */
+        line-height: 1.2;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    .bar-content {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .nav-toggler {
+        display: block;
+        z-index: 1001;
+    }
+
+    .nav-toggler span {
+        display: block;
+        width: 28px;
+        height: 3px;
+        background: var(--white);
+        margin: 6px 0;
+        transition: 0.3s;
+    }
+
+    nav {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        height: 100vh;
+        background: rgba(15, 17, 21, 0.98);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: 0.4s ease-in-out;
+        z-index: 1000;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    #nav-check:checked ~ nav { right: 0; }
+
+    #nav-check:checked ~ .nav-toggler span:nth-child(1) { transform: translateY(9px) rotate(45deg); }
+    #nav-check:checked ~ .nav-toggler span:nth-child(2) { opacity: 0; }
+    #nav-check:checked ~ .nav-toggler span:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
+}
+
+.step p {
+    margin: 0;
+    font-size: 1rem;
+    color: var(--text-dark);
+    line-height: 1.6;
+}

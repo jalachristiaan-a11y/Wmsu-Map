@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WMSU Navigator | Login</title>
+    <link rel="stylesheet" href="../assets/css/Login-Page.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="split-screen">
+       <div class="left-side">
+    <img src="../assets/images/CTE.png" alt="WMSU Campus" class="bg-img">
+    <div class="overlay"></div>
+    <div class="content-left">
+        <div class="logo">WMSU <span>NAVIGATOR</span></div>
+        <div class="hero-text">
+            <h1>Welcome Home, <br><span>Normalite.</span></h1>
+            <p>Step back into the heart of the Crimson Frontier. Access your personalized campus guide and stay connected with the WMSU community.</p>
+        </div>
+    </div>
+</div>
+        <div class="right-side">
+            <div class="form-wrapper">
+                <div class="form-header">
+                    <h2>Welcome Back</h2>
+                    <p>Ready to continue your quest?</p>
+                </div>
+
+                <div class="tab-container">
+                    <span class="tab active">Login</span>
+                    <a href="../html/Fillout-Form.htm" class="tab">Sign Up</a>
+                </div>
+                
+                <form id="loginForm" onsubmit="return handleLogin(event)">
+                    <div class="input-box">
+                        <label>Username</label>
+                        <div class="input-field">
+                            <i class="fas fa-envelope"></i>
+                            <input type="text" placeholder="Enter Username" name="uname" required>
+                        </div>
+                    </div>
+
+                    <div class="input-box">
+                        <div class="label-row">
+                            <label>Password</label>
+                            <a href="#" class="forgot-link">Forgot password?</a>
+                        </div>
+                        <div class="input-field">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" placeholder="Enter Password" name="psw" required>
+                        </div>
+                    </div>
+
+                    <div class="remember-me">
+                        <input type="checkbox" id="keep-logged">
+                        <label for="keep-logged">Keep me logged in</label>
+                    </div>
+
+                    <button type="submit" id="loginButton" class="btn-primary">Login</button>
+
+                    <div class="form-footer">
+                        <p>Don't have an account? <a href="../html/Fillout-Form.htm">Create Account</a></p>
+                        <p><a href="../index.html" class="back-link">← Back To Landing Page</a></p>
+
+                    </div>
+                </form>
+                <footer class="legal-footer">Copyright © 2026 Ian Lim.</footer>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function handleLogin(event) {
+            event.preventDefault();
+            // Simulate a session by setting a flag in local storage
+            localStorage.setItem('isLoggedIn', 'true');
+            // Navigate to the WMSU Map Navigator page
+            window.location.href = '../html/WMSU-Map-Navigator.html';
+            return false;
+        }
+    </script>
+</body>
+</html>
